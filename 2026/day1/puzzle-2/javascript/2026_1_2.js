@@ -1,4 +1,4 @@
-console.log("Advent of Code 2026 Day 1, Puzzle 1:")
+console.log("Advent of Code 2026 Day 1, Puzzle 2:")
 
 // Read the data.txt file
 const fs = require('fs');
