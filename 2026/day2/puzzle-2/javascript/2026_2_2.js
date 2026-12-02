@@ -21,15 +21,14 @@ for (let i = 0; i < input.length; i++) {
 }
 
 let startLetter = "r"
-let checkLetter = ""
 let result = 0;
 
-for (const [key] of Object.entries(colours)) {
-    while (colours[key] > 0) {
-        checkLetter = key
-        result += stepMatrix[startLetter][checkLetter]
+for (let [key, value] of Object.entries(colours)) {
+    if (value > 0) {
+        result += stepMatrix[startLetter][key]
+        value -= 1
+        result += value * 6
         startLetter = key
-        colours[key] -= 1;
     }
 }
 
