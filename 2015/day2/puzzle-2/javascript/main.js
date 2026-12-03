@@ -1,8 +1,8 @@
-console.log("Day 2 code - Puzzle 1");
+console.log("Day 2 code - Puzzle 2");
 
 // Read the file
 const fs = require('fs');
-const file = '../../data.txt';
+const file = '../../data.txt.txt';
 const input = fs.readFileSync(file, 'utf8');
 
 const lines = input.trim().split(/\r?\n/);
